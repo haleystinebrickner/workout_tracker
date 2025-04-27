@@ -1,9 +1,9 @@
 <?php
 
-$server = "*****";
+$server = "YOUR_SERVER";
 $database = "PersonalTrainerDB";
-$username = "*****";
-$password = "*****";
+$username = "YOUR_USERNAME";
+$password = "YOUR_PASSWORD";
 
 try {
     $dsn = "odbc:Driver={ODBC Driver 18 for SQL Server};".
